@@ -1,0 +1,8 @@
+{
+  "FS": 16000,
+  "SEG_LEN": 1024,
+  "SEQ_LEN": 16,
+  "machine": "valve",
+  "id": "id_00",
+  "snr_db_dataset": 6
+}

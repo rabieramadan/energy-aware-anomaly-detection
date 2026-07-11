@@ -1,0 +1,13 @@
+snr_db,method,auc
+-6,Hybrid-concat,0.471
+0,Hybrid-concat,0.989
+6,Hybrid-concat,0.908
+-6,IsoForest (TF),0.888
+0,IsoForest (TF),0.997
+6,IsoForest (TF),0.99
+-6,OC-SVM (TF),0.681
+0,OC-SVM (TF),1.0
+6,OC-SVM (TF),0.995
+-6,Proposed,0.531
+0,Proposed,0.579
+6,Proposed,0.541

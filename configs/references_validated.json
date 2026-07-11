@@ -1,0 +1,138 @@
+[
+ {
+  "key": "park2025",
+  "authors": "S. Park, J. Ryu, S. Lee, J. Yoo",
+  "year": 2025,
+  "title": "Anomaly Detection for Small Gas Pipeline Leaks Using an Acoustic Emission Sensor: A Semi-Supervised Approach via Ensemble Features and Gaussian Hidden Markov Model",
+  "venue": "IEEE Access, vol. 13",
+  "doi": "10.1109/ACCESS.2025.3648738",
+  "note": "source paper"
+ },
+ {
+  "key": "smith2015",
+  "authors": "W. A. Smith, R. B. Randall",
+  "year": 2015,
+  "title": "Rolling element bearing diagnostics using the Case Western Reserve University data: A benchmark study",
+  "venue": "Mechanical Systems and Signal Processing, vol. 64-65, pp. 100-131",
+  "doi": "10.1016/j.ymssp.2015.04.021",
+  "note": "CWRU benchmark"
+ },
+ {
+  "key": "hendriks2022",
+  "authors": "J. Hendriks, P. Dumond, D. A. Knox",
+  "year": 2022,
+  "title": "Towards better benchmarking using the CWRU bearing fault dataset",
+  "venue": "Mechanical Systems and Signal Processing, vol. 169, art. 108732",
+  "doi": "10.1016/j.ymssp.2021.108732",
+  "note": "CWRU pitfalls"
+ },
+ {
+  "key": "lessmeier2016",
+  "authors": "C. Lessmeier, J. K. Kimotho, D. Zimmer, W. Sextro",
+  "year": 2016,
+  "title": "Condition Monitoring of Bearing Damage in Electromechanical Drive Systems by Using Motor Current Signals of Electric Motors: A Benchmark Data Set for Data-Driven Classification",
+  "venue": "Proc. European Conf. of the PHM Society, vol. 3, no. 1",
+  "doi": "10.36001/phme.2016.v3i1.1577",
+  "note": "Paderborn dataset"
+ },
+ {
+  "key": "purohit2019",
+  "authors": "H. Purohit, R. Tanabe, K. Ichige, T. Endo, Y. Nikaido, K. Suefusa, Y. Kawaguchi",
+  "year": 2019,
+  "title": "MIMII Dataset: Sound Dataset for Malfunctioning Industrial Machine Investigation and Inspection",
+  "venue": "Proc. DCASE Workshop; dataset on Zenodo",
+  "doi": "10.5281/zenodo.3384388",
+  "arxiv": "1909.09347",
+  "note": "MIMII dataset"
+ },
+ {
+  "key": "scholkopf2001",
+  "authors": "B. Sch\u00f6lkopf, J. C. Platt, J. Shawe-Taylor, A. J. Smola, R. C. Williamson",
+  "year": 2001,
+  "title": "Estimating the Support of a High-Dimensional Distribution",
+  "venue": "Neural Computation, vol. 13, no. 7, pp. 1443-1471",
+  "doi": "10.1162/089976601750264965",
+  "note": "one-class SVM"
+ },
+ {
+  "key": "liu2008",
+  "authors": "F. T. Liu, K. M. Ting, Z.-H. Zhou",
+  "year": 2008,
+  "title": "Isolation Forest",
+  "venue": "Proc. IEEE Int. Conf. on Data Mining (ICDM), pp. 413-422",
+  "doi": "10.1109/ICDM.2008.17",
+  "note": "Isolation Forest"
+ },
+ {
+  "key": "rabiner1989",
+  "authors": "L. R. Rabiner",
+  "year": 1989,
+  "title": "A tutorial on hidden Markov models and selected applications in speech recognition",
+  "venue": "Proceedings of the IEEE, vol. 77, no. 2, pp. 257-286",
+  "doi": "10.1109/5.18626",
+  "note": "HMM"
+ },
+ {
+  "key": "breunig2000",
+  "authors": "M. M. Breunig, H.-P. Kriegel, R. T. Ng, J. Sander",
+  "year": 2000,
+  "title": "LOF: Identifying Density-Based Local Outliers",
+  "venue": "Proc. ACM SIGMOD, pp. 93-104",
+  "doi": "10.1145/342009.335388",
+  "note": "LOF baseline family"
+ },
+ {
+  "key": "zhou2025",
+  "authors": "N. Zhou, L. Liu, Y. Cheng, F. Zhang, G. Tang, J. Yan",
+  "year": 2025,
+  "title": "A semi-supervised learning framework for bearing fault recognition under strong noise",
+  "venue": "Structural Health Monitoring (online first)",
+  "doi": "10.1177/14759217251337998",
+  "note": "recent semi-sup bearing"
+ },
+ {
+  "key": "jian2025",
+  "authors": "C. Jian, et al.",
+  "year": 2025,
+  "title": "Enhancing unsupervised bearing fault diagnosis through structured prediction in latent subspace",
+  "venue": "Scientific Reports, vol. 15",
+  "doi": "10.1038/s41598-025-26013-0",
+  "note": "recent unsup bearing"
+ },
+ {
+  "key": "entropy2025",
+  "authors": "(Entropy Special Issue)",
+  "year": 2025,
+  "title": "Fault Diagnosis of Semi-Supervised Electromechanical Transmission Systems Under Imbalanced Unlabeled Sample Class Information Screening",
+  "venue": "Entropy, vol. 27, no. 2, art. 175",
+  "doi": "10.3390/e27020175",
+  "note": "recent semi-sup"
+ },
+ {
+  "key": "appsci2025",
+  "authors": "(Applied Sciences)",
+  "year": 2025,
+  "title": "Bearing Semi-Supervised Anomaly Detection Using Only Normal Data",
+  "venue": "Applied Sciences, vol. 15, no. 20, art. 10912",
+  "doi": "10.3390/app152010912",
+  "note": "recent normal-only, CWRU"
+ },
+ {
+  "key": "access2025mimii",
+  "authors": "(IEEE Access)",
+  "year": 2025,
+  "title": "Machine Learning Framework for Industrial Machine Sound Classification in Predictive Maintenance",
+  "venue": "IEEE Access, vol. 13",
+  "doi": "10.1109/ACCESS.2025.3601999",
+  "note": "recent MIMII, same journal"
+ },
+ {
+  "key": "liu2025",
+  "authors": "S. Liu, J. Li, N. Zhou, G. Chen, K. Lu, Y. Wu",
+  "year": 2025,
+  "title": "Intelligent fault diagnosis of rotating machine via Expansive dual-attention fusion Transformer enhanced by semi-supervised learning",
+  "venue": "Expert Systems with Applications, vol. 260, art. 125398",
+  "doi": "10.1016/j.eswa.2024.125398",
+  "note": "recent semi-sup transformer"
+ }
+]

@@ -1,0 +1,91 @@
+dataset,method,seed,auc
+MIMII (energy cue),Proposed,0,0.5410414165666266
+MIMII (energy cue),Hybrid-concat,0,0.9079756902761105
+MIMII (energy cue),OC-SVM (TF),0,0.9949729891956783
+MIMII (energy cue),Proposed,1,0.5395033013205282
+MIMII (energy cue),Hybrid-concat,1,0.9327731092436975
+MIMII (energy cue),OC-SVM (TF),1,0.9949729891956783
+MIMII (energy cue),Proposed,2,0.4987995198079232
+MIMII (energy cue),Hybrid-concat,2,0.897358943577431
+MIMII (energy cue),OC-SVM (TF),2,0.9949729891956783
+CWRU variable-gain,Proposed,0,0.9913333333333333
+CWRU variable-gain,Proposed,0,0.9997333333333333
+CWRU variable-gain,Hybrid-concat,0,0.861111111111111
+CWRU variable-gain,Hybrid-concat,0,0.9563555555555555
+CWRU variable-gain,OC-SVM (TF),0,0.9931111111111111
+CWRU variable-gain,OC-SVM (TF),0,0.9932
+CWRU variable-gain,Proposed,1,0.9832000000000001
+CWRU variable-gain,Proposed,1,0.9969777777777779
+CWRU variable-gain,Hybrid-concat,1,0.815911111111111
+CWRU variable-gain,Hybrid-concat,1,0.9294666666666667
+CWRU variable-gain,OC-SVM (TF),1,0.9901777777777778
+CWRU variable-gain,OC-SVM (TF),1,0.9860444444444446
+CWRU variable-gain,Proposed,2,0.9874222222222222
+CWRU variable-gain,Proposed,2,0.9994666666666666
+CWRU variable-gain,Hybrid-concat,2,0.8794222222222222
+CWRU variable-gain,Hybrid-concat,2,0.9599111111111112
+CWRU variable-gain,OC-SVM (TF),2,0.9973333333333333
+CWRU variable-gain,OC-SVM (TF),2,0.9952444444444444
+Paderborn (real),Proposed,0,0.9994444444444444
+Paderborn (real),Proposed,0,1.0
+Paderborn (real),Proposed,0,1.0
+Paderborn (real),Proposed,0,1.0
+Paderborn (real),Proposed,0,1.0
+Paderborn (real),Proposed,0,1.0
+Paderborn (real),Proposed,0,0.9991666666666666
+Paderborn (real),Hybrid-concat,0,0.9997222222222222
+Paderborn (real),Hybrid-concat,0,1.0
+Paderborn (real),Hybrid-concat,0,1.0
+Paderborn (real),Hybrid-concat,0,1.0
+Paderborn (real),Hybrid-concat,0,1.0
+Paderborn (real),Hybrid-concat,0,1.0
+Paderborn (real),Hybrid-concat,0,1.0
+Paderborn (real),OC-SVM (TF),0,1.0
+Paderborn (real),OC-SVM (TF),0,1.0
+Paderborn (real),OC-SVM (TF),0,1.0
+Paderborn (real),OC-SVM (TF),0,1.0
+Paderborn (real),OC-SVM (TF),0,1.0
+Paderborn (real),OC-SVM (TF),0,1.0
+Paderborn (real),OC-SVM (TF),0,1.0
+Paderborn (real),Proposed,1,0.9991666666666666
+Paderborn (real),Proposed,1,1.0
+Paderborn (real),Proposed,1,1.0
+Paderborn (real),Proposed,1,0.9997222222222222
+Paderborn (real),Proposed,1,1.0
+Paderborn (real),Proposed,1,1.0
+Paderborn (real),Proposed,1,0.9994444444444444
+Paderborn (real),Hybrid-concat,1,0.9986111111111111
+Paderborn (real),Hybrid-concat,1,1.0
+Paderborn (real),Hybrid-concat,1,1.0
+Paderborn (real),Hybrid-concat,1,1.0
+Paderborn (real),Hybrid-concat,1,1.0
+Paderborn (real),Hybrid-concat,1,1.0
+Paderborn (real),Hybrid-concat,1,1.0
+Paderborn (real),OC-SVM (TF),1,1.0
+Paderborn (real),OC-SVM (TF),1,1.0
+Paderborn (real),OC-SVM (TF),1,1.0
+Paderborn (real),OC-SVM (TF),1,1.0
+Paderborn (real),OC-SVM (TF),1,1.0
+Paderborn (real),OC-SVM (TF),1,1.0
+Paderborn (real),OC-SVM (TF),1,1.0
+Paderborn (real),Proposed,2,1.0
+Paderborn (real),Proposed,2,1.0
+Paderborn (real),Proposed,2,1.0
+Paderborn (real),Proposed,2,1.0
+Paderborn (real),Proposed,2,1.0
+Paderborn (real),Proposed,2,1.0
+Paderborn (real),Proposed,2,0.9988888888888888
+Paderborn (real),Hybrid-concat,2,1.0
+Paderborn (real),Hybrid-concat,2,1.0
+Paderborn (real),Hybrid-concat,2,1.0
+Paderborn (real),Hybrid-concat,2,1.0
+Paderborn (real),Hybrid-concat,2,1.0
+Paderborn (real),Hybrid-concat,2,1.0
+Paderborn (real),Hybrid-concat,2,1.0
+Paderborn (real),OC-SVM (TF),2,1.0
+Paderborn (real),OC-SVM (TF),2,1.0
+Paderborn (real),OC-SVM (TF),2,1.0
+Paderborn (real),OC-SVM (TF),2,1.0
+Paderborn (real),OC-SVM (TF),2,1.0
+Paderborn (real),OC-SVM (TF),2,1.0
+Paderborn (real),OC-SVM (TF),2,1.0

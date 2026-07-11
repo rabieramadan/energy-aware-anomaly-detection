@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/cwru/
+data/mimii/
+data/paderborn/
+*.npz
+*.pkl
+.DS_Store
+paper/*.aux
+paper/*.log
+paper/*.out

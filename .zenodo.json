@@ -1,0 +1,37 @@
+{
+  "title": "Energy-Aware Ensemble-Histogram Anomaly Detection: code and reproduction package",
+  "description": "Reproducibility package for the paper 'Energy-Aware Ensemble-Histogram Anomaly Detection: Diagnosing and Repairing an Energy Blind Spot and Mapping the Operating Envelope of a Semi-Supervised Machine-Fault Detector'. Contains the full pipeline (ensemble spectral-histogram feature extractor, Gaussian HMM, energy-aware hybrid variant, and baselines including OC-SVM, Isolation Forest, 1D-CNN autoencoder and Deep SVDD), the evaluation harness, preprocessed sequence banks, all result CSVs, figure-generation scripts, and one-command reproduction drivers for the CWRU, MIMII and Paderborn benchmarks.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ramadan, Rabie A.",
+      "affiliation": "University of Nizwa, Oman",
+      "orcid": "0000-0002-0281-9381"
+    }
+  ],
+  "keywords": [
+    "anomaly detection",
+    "semi-supervised learning",
+    "one-class SVM",
+    "Gaussian HMM",
+    "condition monitoring",
+    "bearing fault diagnosis",
+    "MIMII",
+    "CWRU",
+    "Paderborn"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.1109/ACCESS.2025.3648738",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.3384388",
+      "scheme": "doi"
+    }
+  ]
+}

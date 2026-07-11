@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying data, please cite it as below."
+title: "Energy-Aware Ensemble-Histogram Anomaly Detection: code and reproduction package"
+type: software
+authors:
+  - family-names: Ramadan
+    given-names: Rabie A.
+    orcid: "https://orcid.org/0000-0002-0281-9381"
+    affiliation: "University of Nizwa, Oman"
+license: MIT
+keywords:
+  - anomaly detection
+  - semi-supervised learning
+  - one-class SVM
+  - Gaussian hidden Markov model
+  - condition monitoring
+  - bearing fault diagnosis

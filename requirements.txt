@@ -1,0 +1,18 @@
+# Core pipeline (Proposed, Hybrid, OC-SVM, IsolationForest baselines)
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+hmmlearn>=0.3.0
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+statsmodels>=0.14        # McNemar test
+
+# 1D-CNN and LSTM autoencoder baselines (CPU is sufficient)
+# Install separately to keep the core light:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0        # required for r08 Deep SVDD (and CNN/LSTM AE baselines)
+
+# Paderborn RAR extraction needs a system tool, not a pip package:
+#   conda install -c conda-forge libarchive-tools   # provides bsdtar
+#   (or apt-get install libarchive-tools / unrar)

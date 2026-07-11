@@ -1,0 +1,72 @@
+{
+ "park2025": {
+  "ok": true,
+  "title": "Anomaly Detection for Small Gas Pipeline Leaks Using an Acoustic Emission Sensor",
+  "year": 2025,
+  "venue": "IEEE Access",
+  "type": "journal-article"
+ },
+ "smith2015_cwru": {
+  "ok": true,
+  "title": "Rolling element bearing diagnostics using the Case Western Reserve University da",
+  "year": 2015,
+  "venue": "Mechanical Systems and Signal Processing",
+  "type": "journal-article"
+ },
+ "lessmeier2016_paderborn": {
+  "ok": true,
+  "title": "Condition Monitoring of Bearing Damage in Electromechanical Drive Systems by Usi",
+  "year": 2016,
+  "venue": "PHM Society European Conference",
+  "type": "journal-article"
+ },
+ "hendriks2022_cwru": {
+  "ok": true,
+  "title": "Towards better benchmarking using the CWRU bearing fault dataset",
+  "year": 2022,
+  "venue": "Mechanical Systems and Signal Processing",
+  "type": "journal-article"
+ },
+ "zhou2025_semisup_noise": {
+  "ok": true,
+  "title": "A semi-supervised learning framework for bearing fault recognition under strong ",
+  "year": 2025,
+  "venue": "Structural Health Monitoring",
+  "type": "journal-article"
+ },
+ "scirep2025_unsup": {
+  "ok": true,
+  "title": "Enhancing unsupervised bearing fault diagnosis through structured prediction in ",
+  "year": 2025,
+  "venue": "Scientific Reports",
+  "type": "journal-article"
+ },
+ "entropy2025_semisup": {
+  "ok": true,
+  "title": "Fault Diagnosis of Semi-Supervised Electromechanical Transmission Systems Under ",
+  "year": 2025,
+  "venue": "Entropy",
+  "type": "journal-article"
+ },
+ "appsci2025_normalonly": {
+  "ok": true,
+  "title": "Bearing Semi-Supervised Anomaly Detection Using Only Normal Data",
+  "year": 2025,
+  "venue": "Applied Sciences",
+  "type": "journal-article"
+ },
+ "access2025_mimii_ct": {
+  "ok": true,
+  "title": "Machine Learning Framework for Industrial Machine Sound Classification in Predic",
+  "year": 2025,
+  "venue": "IEEE Access",
+  "type": "journal-article"
+ },
+ "liu2025_transformer": {
+  "ok": true,
+  "title": "Intelligent fault diagnosis of rotating machine via Expansive dual-attention fus",
+  "year": 2025,
+  "venue": "Expert Systems with Applications",
+  "type": "journal-article"
+ }
+}

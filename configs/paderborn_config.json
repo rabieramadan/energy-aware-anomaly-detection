@@ -1,0 +1,139 @@
+{
+  "FS": 64000,
+  "SEG_LEN": 2048,
+  "SEQ_LEN": 16,
+  "opcon": "N09_M07_F10",
+  "bearing_meta": {
+    "K001": [
+      "healthy",
+      0,
+      "none"
+    ],
+    "K002": [
+      "healthy",
+      0,
+      "none"
+    ],
+    "K003": [
+      "healthy",
+      0,
+      "none"
+    ],
+    "KI04": [
+      "inner",
+      1,
+      "real"
+    ],
+    "KI18": [
+      "inner",
+      2,
+      "real"
+    ],
+    "KI16": [
+      "inner",
+      3,
+      "real"
+    ],
+    "KA22": [
+      "outer",
+      1,
+      "real"
+    ],
+    "KA16": [
+      "outer",
+      2,
+      "real"
+    ],
+    "KB23": [
+      "combined",
+      2,
+      "real"
+    ],
+    "KB24": [
+      "combined",
+      3,
+      "real"
+    ]
+  },
+  "damage_catalogue": {
+    "K001": {
+      "class": "healthy",
+      "damage": "none",
+      "element": null,
+      "extent": 0,
+      "origin": "healthy"
+    },
+    "K002": {
+      "class": "healthy",
+      "damage": "none",
+      "element": null,
+      "extent": 0,
+      "origin": "healthy"
+    },
+    "K003": {
+      "class": "healthy",
+      "damage": "none",
+      "element": null,
+      "extent": 0,
+      "origin": "healthy"
+    },
+    "KI04": {
+      "class": "inner",
+      "damage": "fatigue: pitting",
+      "element": "IR",
+      "extent": 1,
+      "origin": "real (accelerated lifetime)",
+      "characteristic": "single point"
+    },
+    "KI18": {
+      "class": "inner",
+      "damage": "fatigue: pitting",
+      "element": "IR",
+      "extent": 2,
+      "origin": "real (accelerated lifetime)",
+      "characteristic": "single point"
+    },
+    "KI16": {
+      "class": "inner",
+      "damage": "fatigue: pitting",
+      "element": "IR",
+      "extent": 3,
+      "origin": "real (accelerated lifetime)",
+      "characteristic": "single point"
+    },
+    "KA22": {
+      "class": "outer",
+      "damage": "fatigue: pitting",
+      "element": "OR",
+      "extent": 1,
+      "origin": "real (accelerated lifetime)",
+      "characteristic": "single point"
+    },
+    "KA16": {
+      "class": "outer",
+      "damage": "fatigue: pitting",
+      "element": "OR",
+      "extent": 2,
+      "origin": "real (accelerated lifetime)",
+      "characteristic": "single point"
+    },
+    "KB23": {
+      "class": "combined",
+      "damage": "fatigue: pitting",
+      "element": "IR(+OR)",
+      "extent": 2,
+      "origin": "real (accelerated lifetime)",
+      "characteristic": "single point"
+    },
+    "KB24": {
+      "class": "combined",
+      "damage": "fatigue: pitting",
+      "element": "IR(+OR)",
+      "extent": 3,
+      "origin": "real (accelerated lifetime)",
+      "characteristic": "distributed"
+    }
+  },
+  "taxonomy_source": "Lessmeier et al. 2016, PHM Europe (verified against arXiv:2310.11477, arXiv:2412.11123, ResearchGate 305033264)",
+  "all_faults_real": true
+}

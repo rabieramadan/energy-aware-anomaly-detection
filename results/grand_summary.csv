@@ -1,0 +1,7 @@
+method,CWRU_whitenoise_AUC,CWRU_varyinggain_AUC,MIMII_6dB_AUC,Paderborn_real_AUC,Paderborn_real_F1
+Proposed,0.844,0.991,0.526,0.999,0.967
+Hybrid-concat,0.88,0.9,0.913,1.0,0.989
+OC-SVM (TF),0.97,1.0,0.995,1.0,0.822
+IsoForest (TF),0.951,0.972,0.99,0.896,0.667
+1D-CNN-AE,0.878,,0.923,,
+Deep SVDD,0.703,,0.995,0.839,0.745

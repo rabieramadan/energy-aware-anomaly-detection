@@ -1,0 +1,8 @@
+dataset,method,auc_mean,auc_lo,auc_hi,f1_mean,f1_lo,f1_hi
+Paderborn,Proposed,1.0,0.999,1.0,0.994,0.988,0.999
+Paderborn,Hybrid,1.0,1.0,1.0,0.999,0.996,1.0
+Paderborn,OC-SVM (TF),1.0,1.0,1.0,0.969,0.958,0.98
+Paderborn,IsoForest (TF),0.946,0.907,0.976,0.933,0.915,0.95
+MIMII,Proposed,0.542,0.478,0.607,0.168,0.109,0.23
+MIMII,Hybrid,0.907,0.853,0.951,0.903,0.872,0.931
+MIMII,OC-SVM (TF),0.995,0.987,1.0,0.956,0.937,0.974

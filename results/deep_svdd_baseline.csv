@@ -1,0 +1,5 @@
+method,regime,value
+Deep SVDD,CWRU_whitenoise_AUC,0.703
+Deep SVDD,MIMII_6dB_AUC,0.995
+Deep SVDD,Paderborn_real_AUC,0.839
+Deep SVDD,Paderborn_real_F1,0.745

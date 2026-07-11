@@ -1,0 +1,5 @@
+method,train_s,infer_ms_per_seq
+Proposed,4.12,7.27
+Hybrid-concat,4.28,7.91
+OC-SVM (TF),0.18,0.78
+IsoForest (TF),0.32,0.83

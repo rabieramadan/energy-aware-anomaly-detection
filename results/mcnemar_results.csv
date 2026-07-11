@@ -1,0 +1,7 @@
+comparison,dataset,prop_only_correct,other_only_correct,chi2,p_value
+Proposed vs OC-SVM (TF),CWRU @ -10dB,35,270,179.53,6.144781329075931e-41
+Proposed vs IsoForest (TF),CWRU @ -10dB,16,268,221.83,3.599467069516925e-50
+Proposed vs 1D-CNN-AE,CWRU @ -10dB,267,162,25.21,5.135839680039533e-07
+Proposed vs OC-SVM (TF),MIMII valve,15,189,146.71,9.077277800820905e-34
+Proposed vs IsoForest (TF),MIMII valve,11,194,161.58,5.109060725332715e-37
+Proposed vs 1D-CNN-AE,MIMII valve,18,161,112.65,2.5768719692762475e-26
