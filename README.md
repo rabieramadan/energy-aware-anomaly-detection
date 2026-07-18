@@ -47,13 +47,16 @@ drivers demonstrate this and are picked up automatically by `reproduce_all.py`:
 python reproduce/r09_family_normalizers.py   # L1 / L2 / Linf + un-normalized channel
 python reproduce/r10_extra_baselines.py      # LOF and PCA-reconstruction converse controls
 python reproduce/r11_family_figure.py        # renders fig_family_blindness.png
+python reproduce/r12_energy_shape_map.py     # energy x shape 2D transition map (paper Fig. 5)
+python reproduce/r13_invariance_frontier.py  # tunable invariance-sensitivity frontier (paper Fig. 6)
+python reproduce/r14_noise_robustness.py     # noise robustness of blindness + repair (paper Fig. 7)
 ```
 
 Under an exact pure-energy contrast, **every** 1-homogeneous normalizer (L1, L2,
 Linf) scores ROC-AUC 0.500, independent of the downstream classifier, while an
 un-normalized log-band-energy channel scores 1.000 — the empirical form of the
 paper's Corollary 1. These experiments are self-contained (they synthesize their
-own signals) and each self-checks against the reported values.
+own signals) and each self-checks against the reported values. Three further drivers (`r12`-`r14`) map the blind spot across the joint energy-shape fault plane, trace the tunable invariance-sensitivity frontier of the energy-tolerance dead-zone, and confirm the repair is robust down to -6 dB SNR at no cost on shape-carrying faults.
 
 ---
 

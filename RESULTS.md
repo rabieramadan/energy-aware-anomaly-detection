@@ -24,3 +24,6 @@
 | Interference/gain crossover | — | results/crossover_interference.csv, crossover_gain.csv |
 | Fig. family-wide energy-blindness (L1/L2/Linf) | figures/fig_family_blindness.png | reproduce/r09_family_normalizers.py -> family_experiment.json |
 | Converse-control baselines (LOF, PCA-recon) | — | reproduce/r10_extra_baselines.py -> extra_baselines.json |
+| Fig. energy x shape 2D map | figures/fig_2dmap.png | reproduce/r12_energy_shape_map.py -> exp_2dmap.json |
+| Fig. invariance-sensitivity frontier | figures/fig_pareto.png | reproduce/r13_invariance_frontier.py -> exp_pareto.json |
+| Fig. noise robustness | figures/fig_noise.png | reproduce/r14_noise_robustness.py -> exp_noise.json |
