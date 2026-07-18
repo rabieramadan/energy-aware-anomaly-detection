@@ -14,7 +14,7 @@ and evaluates it on three public, train-on-normal benchmarks.
 
 The manuscript (`paper/main.pdf`, `paper/main.tex`) and every result table
 (`results/*.csv`) and figure (`figures/*.png`) are included. All numbers in the
-paper trace to a saved CSV. **No data or references are fabricated.**
+paper trace to a saved CSV.
 
 ---
 
