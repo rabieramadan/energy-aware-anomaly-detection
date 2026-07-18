@@ -91,4 +91,15 @@ if __name__ == "__main__":
 
     json.dump({"gains": gains, "shapes": shapes, "energy": energy, "shape": shape},
               open("family_experiment.json", "w"), indent=1)
+
+    # --- self-checks against the paper (Corollary 1 / Fig. 2) ---
+    def chk(name, cond):
+        print(f"[OK ] {name}" if cond else f"[XX ] {name}")
+    for k in ["L1", "L2", "Linf"]:
+        chk(f"{k} energy-blind (AUC=0.50 +/-0.01 all gains)",
+            all(abs(a - 0.5) < 0.01 for a in energy[k]))
+    chk("un-normalized channel energy-sensitive (AUC=1.00)",
+        all(a > 0.99 for a in energy["raw-energy"]))
+    chk("all front ends shape-sensitive (AUC=1.00)",
+        all(a > 0.99 for k in kinds for a in shape[k]))
     print("wrote family_experiment.json")

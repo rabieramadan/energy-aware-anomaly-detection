@@ -82,4 +82,11 @@ if __name__ == "__main__":
         print(det, "energy:", [f"{a:.3f}" for a in res[det]["energy"]],
               "shape:", [f"{a:.3f}" for a in res[det]["shape"]])
     json.dump(res, open("extra_baselines.json", "w"), indent=1)
+
+    # --- self-checks: un-normalized detectors SEE the pure-energy axis ---
+    def chk(name, cond):
+        print(f"[OK ] {name}" if cond else f"[XX ] {name}")
+    for det in ["LOF", "PCA-recon"]:
+        chk(f"{det} detects pure-energy fault (AUC=1.00 all gains)",
+            all(a > 0.99 for a in res[det]["energy"]))
     print("wrote extra_baselines.json")

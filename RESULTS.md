@@ -22,3 +22,5 @@
 | CWNN-AE baseline | — | results/cnnae_cwru.csv, cnnae_mimii.csv |
 | GHMM ablation | — | results/ablation_ghmm.csv |
 | Interference/gain crossover | — | results/crossover_interference.csv, crossover_gain.csv |
+| Fig. family-wide energy-blindness (L1/L2/Linf) | figures/fig_family_blindness.png | reproduce/r09_family_normalizers.py -> family_experiment.json |
+| Converse-control baselines (LOF, PCA-recon) | — | reproduce/r10_extra_baselines.py -> extra_baselines.json |

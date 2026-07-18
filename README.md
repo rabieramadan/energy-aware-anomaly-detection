@@ -37,6 +37,24 @@ signal energy, because it L1-normalizes each spectral histogram (it is a pure
 *shape* detector). The hybrid variant restores an energy channel and repairs the
 blind spot.
 
+### Family-level extension (new analysis)
+
+The blind spot is not specific to the L1 front end: it is a structural property
+of the whole *amplitude-normalized spectral-histogram family*. Three additional
+drivers demonstrate this and are picked up automatically by `reproduce_all.py`:
+
+```bash
+python reproduce/r09_family_normalizers.py   # L1 / L2 / Linf + un-normalized channel
+python reproduce/r10_extra_baselines.py      # LOF and PCA-reconstruction converse controls
+python reproduce/r11_family_figure.py        # renders fig_family_blindness.png
+```
+
+Under an exact pure-energy contrast, **every** 1-homogeneous normalizer (L1, L2,
+Linf) scores ROC-AUC 0.500, independent of the downstream classifier, while an
+un-normalized log-band-energy channel scores 1.000 — the empirical form of the
+paper's Corollary 1. These experiments are self-contained (they synthesize their
+own signals) and each self-checks against the reported values.
+
 ---
 
 ## Reproduce every headline result (one command)
